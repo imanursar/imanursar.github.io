@@ -5,7 +5,6 @@
 layout: default
 title: Identity Knowledge Graph
 parent: Knowledge Graphs
-grand_parent: Data Engineering
 permalink: /graphs/identity/
 nav_order: 102
 ---

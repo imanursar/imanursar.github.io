@@ -5,7 +5,6 @@
 layout: default
 title: CSV to Graph Ingestion
 parent: Knowledge Graphs
-grand_parent: Data Engineering
 permalink: /graphs/ingestion/
 nav_order: 100
 ---

@@ -5,7 +5,6 @@
 layout: default
 title: Metadata Knowledge Graph
 parent: Knowledge Graphs
-grand_parent: Data Engineering
 permalink: /graphs/metadata/
 nav_order: 101
 ---
