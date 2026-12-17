@@ -3,7 +3,7 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: default
-title: Shortest Path Analysis Using Dijkstra's Algorithm
+title: Shortest Path Analysis
 parent: Knowledge Graphs
 permalink: /graphs/shortpath/
 nav_order: 104

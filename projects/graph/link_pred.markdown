@@ -3,7 +3,7 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: default
-title: Graph Link Prediction - Identifying Potential Relationships Between Entities
+title: Graph Link Prediction
 parent: Knowledge Graphs
 permalink: /graphs/link_pred/
 nav_order: 105
